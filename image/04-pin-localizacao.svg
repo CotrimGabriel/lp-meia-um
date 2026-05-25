@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Pin de localização</title>
+  <desc id="desc">Ícone outline de pin de localização representando imóvel fora do sistema</desc>
+  <rect width="64" height="64" rx="14" fill="#EEF3FD"/>
+  <path d="M32 49.5C32 49.5 45 38.5 45 27.5C45 20.32 39.18 14.5 32 14.5C24.82 14.5 19 20.32 19 27.5C19 38.5 32 49.5 32 49.5Z" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="27.5" r="4.5" stroke="#3B6FE8" stroke-width="2.4"/>
+  <path d="M21 49.5H43" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

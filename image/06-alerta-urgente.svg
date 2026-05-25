@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Triângulo de alerta</title>
+  <desc id="desc">Ícone outline de triângulo de alerta com exclamação representando notificação urgente</desc>
+  <rect width="64" height="64" rx="14" fill="#EEF3FD"/>
+  <path d="M30.1 16.9L15.4 43.2C14.55 44.72 15.65 46.6 17.4 46.6H46.6C48.35 46.6 49.45 44.72 48.6 43.2L33.9 16.9C33.05 15.38 30.95 15.38 30.1 16.9Z" stroke="#3B6FE8" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M32 26.5V35.5" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M32 40.5H32.02" stroke="#3B6FE8" stroke-width="3" stroke-linecap="round"/>
+</svg>

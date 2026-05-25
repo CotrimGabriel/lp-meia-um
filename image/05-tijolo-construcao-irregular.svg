@@ -1,0 +1,9 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Tijolo com X</title>
+  <desc id="desc">Ícone outline de tijolo com X representando construção irregular</desc>
+  <rect width="64" height="64" rx="14" fill="#EEF3FD"/>
+  <rect x="15.5" y="20.5" width="33" height="23" rx="4" stroke="#3B6FE8" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M15.5 32H48.5" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M26.5 20.5V32M37.5 32V43.5" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M42.5 41.5L51.5 50.5M51.5 41.5L42.5 50.5" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

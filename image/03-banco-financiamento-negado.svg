@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Banco com X</title>
+  <desc id="desc">Ícone outline de banco com X representando financiamento negado</desc>
+  <rect width="64" height="64" rx="14" fill="#EEF3FD"/>
+  <path d="M17 25.5H41" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M19.5 25.5L32 16.5L44.5 25.5" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20.5 45.5H39.5" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M23 29V41.5M32 29V41.5" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M44 38L52 46M52 38L44 46" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

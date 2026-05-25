@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Cadeado fechado</title>
+  <desc id="desc">Ícone outline de cadeado fechado representando bloqueio</desc>
+  <rect width="64" height="64" rx="14" fill="#EEF3FD"/>
+  <path d="M22 29V24.5C22 18.977 26.477 14.5 32 14.5C37.523 14.5 42 18.977 42 24.5V29" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18.5" y="28.5" width="27" height="21" rx="4.5" stroke="#3B6FE8" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M32 37V42" stroke="#3B6FE8" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
