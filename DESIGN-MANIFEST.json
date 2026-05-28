@@ -1,0 +1,231 @@
+{
+  "schema": "open-design.design-manifest.v1",
+  "title": "0c17db53-4c65-4942-b92b-1068f8289e73",
+  "entryFile": "index.html",
+  "sourceFiles": {
+    "all": [
+      "brand-spec.md",
+      "image/mppucncj-meiaumeng-sobre-nos.jpg",
+      "image/mppv39ez-meiaumeng-IMG_2589-original.jpg",
+      "index.html",
+      "referencias/01-cadeado-fechado.svg",
+      "referencias/02-casa-documentacao.svg",
+      "referencias/03-banco-financiamento-negado.svg",
+      "referencias/04-pin-localizacao.svg",
+      "referencias/05-tijolo-construcao-irregular.svg",
+      "referencias/06-alerta-urgente.svg",
+      "referencias/mpkknxsp-FireShot-Capture-002---Habite-se-no-DF-_-Como-Tirar_-Quanto-Custa-e-Prazo---D_arc_---_darcservicos.com.br_.png",
+      "referencias/mpkknxv1-FireShot-Capture-003---Meia-Um-Engenharia---_meiaumeng.com.br_.png",
+      "referencias/mpklsyt8-Captura-de-tela-2026-05-24-234422.png",
+      "referencias/mpkobaqc-Image.jpg",
+      "referencias/mpl73iim-image.png",
+      "referencias/mpl93sga-image.png",
+      "referencias/mplg81yr-01-cadeado-fechado.png",
+      "referencias/mplg81z1-02-casa-documentacao.png",
+      "referencias/mplg81z8-03-banco-financiamento-negado.png",
+      "referencias/mplg81zf-04-pin-localizacao.png",
+      "referencias/mplg81zm-05-tijolo-construcao-irregular.png",
+      "referencias/mplg81zv-06-alerta-urgente.png",
+      "referencias/mpmqjv7z-image.png",
+      "referencias/mpmqwrbh-image.png",
+      "referencias/mpptvaos-image.png",
+      "referencias/mppuchnn-anuncio.png",
+      "referencias/mpputs8r-image.png",
+      "referencias/mppv6ouv-image.png",
+      "referencias/mppvag30-image.png",
+      "script.js",
+      "styles.css"
+    ],
+    "html": [
+      "index.html"
+    ],
+    "css": [
+      "styles.css"
+    ],
+    "scriptsAndComponents": [
+      "script.js"
+    ],
+    "assets": [
+      "brand-spec.md",
+      "image/mppucncj-meiaumeng-sobre-nos.jpg",
+      "image/mppv39ez-meiaumeng-IMG_2589-original.jpg",
+      "referencias/01-cadeado-fechado.svg",
+      "referencias/02-casa-documentacao.svg",
+      "referencias/03-banco-financiamento-negado.svg",
+      "referencias/04-pin-localizacao.svg",
+      "referencias/05-tijolo-construcao-irregular.svg",
+      "referencias/06-alerta-urgente.svg",
+      "referencias/mpkknxsp-FireShot-Capture-002---Habite-se-no-DF-_-Como-Tirar_-Quanto-Custa-e-Prazo---D_arc_---_darcservicos.com.br_.png",
+      "referencias/mpkknxv1-FireShot-Capture-003---Meia-Um-Engenharia---_meiaumeng.com.br_.png",
+      "referencias/mpklsyt8-Captura-de-tela-2026-05-24-234422.png",
+      "referencias/mpkobaqc-Image.jpg",
+      "referencias/mpl73iim-image.png",
+      "referencias/mpl93sga-image.png",
+      "referencias/mplg81yr-01-cadeado-fechado.png",
+      "referencias/mplg81z1-02-casa-documentacao.png",
+      "referencias/mplg81z8-03-banco-financiamento-negado.png",
+      "referencias/mplg81zf-04-pin-localizacao.png",
+      "referencias/mplg81zm-05-tijolo-construcao-irregular.png",
+      "referencias/mplg81zv-06-alerta-urgente.png",
+      "referencias/mpmqjv7z-image.png",
+      "referencias/mpmqwrbh-image.png",
+      "referencias/mpptvaos-image.png",
+      "referencias/mppuchnn-anuncio.png",
+      "referencias/mpputs8r-image.png",
+      "referencias/mppv6ouv-image.png",
+      "referencias/mppvag30-image.png"
+    ]
+  },
+  "screens": [
+    {
+      "file": "index.html",
+      "role": "screen",
+      "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
+    }
+  ],
+  "screenFilePolicy": {
+    "mode": "screen-file-first",
+    "entryFileRole": "primary-screen",
+    "rules": [
+      "Each distinct user-facing screen or surface must be delivered and implemented as its own file/route.",
+      "If a landing page is present or requested, keep it in landing.html and do not merge it into the product app screen.",
+      "When multiple HTML screens exist, index.html is a launcher/overview only; it must not be treated as the combined final UI.",
+      "Keep product app screens, landing pages, platform screens, and OS widget surfaces separate in production code."
+    ]
+  },
+  "appModules": [
+    "Identify domain-specific in-app modules from the exported UI; do not reduce them to generic cards.",
+    "For each major module, implement purpose, default/loading/empty/error/success states, and responsive behavior.",
+    "Keep app modules separate from OS home-screen widgets in the production component model."
+  ],
+  "osWidgets": [
+    "If the export includes home-screen, lock-screen, Live Activity, tablet glance, or Android widget surfaces, implement them as platform quick-access surfaces outside the app UI.",
+    "If none are present, do not invent OS widgets unless the product requirements request them."
+  ],
+  "landingPage": {
+    "detection": "Inspect files and screen names for a marketing/landing page surface. If present, keep it separate from product app screens.",
+    "requiredSections": [
+      "hero",
+      "value props",
+      "product proof/screenshots",
+      "feature proof",
+      "CTA"
+    ]
+  },
+  "tokens": {
+    "source": [
+      "styles.css"
+    ],
+    "required": [
+      "background",
+      "surface",
+      "foreground",
+      "muted text",
+      "border",
+      "accent",
+      "radius",
+      "shadow",
+      "spacing",
+      "type scale",
+      "motion"
+    ],
+    "note": "Extract/freeze tokens before framework implementation so coding tools do not substitute default theme colors or typography."
+  },
+  "interactions": {
+    "source": [
+      "script.js"
+    ],
+    "requiredStates": [
+      "default",
+      "hover",
+      "focus",
+      "active",
+      "disabled",
+      "loading",
+      "empty",
+      "error",
+      "success"
+    ],
+    "requiredBehaviors": [
+      "forms/validation where present",
+      "tabs/filters where present",
+      "dialogs/sheets/drawers where present",
+      "copy/generate/share actions where present",
+      "player or quick controls where present"
+    ],
+    "note": "If the prototype is static, derive missing behavior from visible controls and document it before coding."
+  },
+  "responsiveViewports": [
+    {
+      "name": "mobile-compact",
+      "width": 360,
+      "height": 800,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "mobile-standard",
+      "width": 390,
+      "height": 844,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "mobile-large",
+      "width": 430,
+      "height": 932,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "foldable-small-tablet",
+      "width": 600,
+      "height": 960,
+      "category": "foldable-tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "tablet-portrait",
+      "width": 820,
+      "height": 1180,
+      "category": "tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "tablet-landscape",
+      "width": 1024,
+      "height": 768,
+      "category": "tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "laptop",
+      "width": 1366,
+      "height": 768,
+      "category": "desktop",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "category": "desktop",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "wide",
+      "width": 1920,
+      "height": 1080,
+      "category": "wide",
+      "mustAvoidHorizontalScroll": true
+    }
+  ],
+  "implementationChecklist": [
+    "Open entryFile first and map screens, modules, tokens, and interactions.",
+    "Extract tokens before writing framework components.",
+    "Implement app-specific modules with real states instead of generic card grids.",
+    "Preserve or rebuild JS interactions for meaningful UX actions.",
+    "Validate screenshots at desktop/tablet/mobile viewports with no horizontal overflow.",
+    "Keep landing pages, in-app modules, and OS widgets as separate implementation surfaces."
+  ]
+}
